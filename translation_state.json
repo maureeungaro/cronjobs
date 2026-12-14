@@ -2,48 +2,48 @@
   "gemc/src": {
     "README.md": {
       "it": {
-        "src_sha256": "db0847045feec726e9b363df007c0231224574fab91d0b66bef6b403a604aa56",
-        "updated": "2026-11-19T10:44:26",
-        "tag": "0.5-28-g4b109e13"
+        "src_sha256": "71d4bba631140538807ae5903338f71c4ba31c1a7fdbc2d5590ada268014d5b2",
+        "updated": "2026-12-10T16:19:29",
+        "tag": "0.5-46-geb7d8261"
       },
       "ja": {
-        "src_sha256": "db0847045feec726e9b363df007c0231224574fab91d0b66bef6b403a604aa56",
-        "updated": "2026-11-19T10:47:57",
-        "tag": "0.5-28-g4b109e13"
+        "src_sha256": "71d4bba631140538807ae5903338f71c4ba31c1a7fdbc2d5590ada268014d5b2",
+        "updated": "2026-12-10T16:23:23",
+        "tag": "0.5-46-geb7d8261"
       },
       "fr": {
-        "src_sha256": "db0847045feec726e9b363df007c0231224574fab91d0b66bef6b403a604aa56",
-        "updated": "2026-11-19T10:51:08",
-        "tag": "0.5-28-g4b109e13"
+        "src_sha256": "71d4bba631140538807ae5903338f71c4ba31c1a7fdbc2d5590ada268014d5b2",
+        "updated": "2026-12-10T16:26:52",
+        "tag": "0.5-46-geb7d8261"
       },
       "zh": {
-        "src_sha256": "db0847045feec726e9b363df007c0231224574fab91d0b66bef6b403a604aa56",
-        "updated": "2026-11-19T10:54:15",
-        "tag": "0.5-28-g4b109e13"
+        "src_sha256": "71d4bba631140538807ae5903338f71c4ba31c1a7fdbc2d5590ada268014d5b2",
+        "updated": "2026-12-10T16:30:14",
+        "tag": "0.5-46-geb7d8261"
       }
     }
   },
   "gemc/pygemc": {
     "README.md": {
       "it": {
-        "src_sha256": "690d86192a19c0e5f72a4267fdd2795b881990c1de554cfbf6c1c92fe8981fe6",
-        "updated": "2026-11-19T10:57:42",
-        "tag": "v0.5.0-5-g15b7d9a"
+        "src_sha256": "7330311fcb738adbf57cae4a359f497f28b9bf355866a735482def1642219ec4",
+        "updated": "2026-12-10T16:33:51",
+        "tag": "v0.5.0-8-g9fddfac"
       },
       "ja": {
-        "src_sha256": "690d86192a19c0e5f72a4267fdd2795b881990c1de554cfbf6c1c92fe8981fe6",
-        "updated": "2026-11-19T11:01:29",
-        "tag": "v0.5.0-5-g15b7d9a"
+        "src_sha256": "7330311fcb738adbf57cae4a359f497f28b9bf355866a735482def1642219ec4",
+        "updated": "2026-12-10T16:37:48",
+        "tag": "v0.5.0-8-g9fddfac"
       },
       "fr": {
-        "src_sha256": "690d86192a19c0e5f72a4267fdd2795b881990c1de554cfbf6c1c92fe8981fe6",
-        "updated": "2026-11-19T11:04:53",
-        "tag": "v0.5.0-5-g15b7d9a"
+        "src_sha256": "7330311fcb738adbf57cae4a359f497f28b9bf355866a735482def1642219ec4",
+        "updated": "2026-12-10T16:41:16",
+        "tag": "v0.5.0-8-g9fddfac"
       },
       "zh": {
-        "src_sha256": "690d86192a19c0e5f72a4267fdd2795b881990c1de554cfbf6c1c92fe8981fe6",
-        "updated": "2026-11-19T11:08:13",
-        "tag": "v0.5.0-5-g15b7d9a"
+        "src_sha256": "7330311fcb738adbf57cae4a359f497f28b9bf355866a735482def1642219ec4",
+        "updated": "2026-12-10T16:44:40",
+        "tag": "v0.5.0-8-g9fddfac"
       }
     }
   },
@@ -96,46 +96,46 @@
     },
     "b_installation.markdown": {
       "it": {
-        "src_sha256": "7e21371fca3d90a373d8a52e2a7def316410717187152d122799318a15510547",
-        "updated": "2026-11-19T10:05:31",
-        "tag": "ab96d2f"
+        "src_sha256": "30a1c4f70b62679d9ba98fd4653d0ad037f50ae3111dd9c8e41904e45ccc0187",
+        "updated": "2026-12-10T15:58:28",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "7e21371fca3d90a373d8a52e2a7def316410717187152d122799318a15510547",
-        "updated": "2026-11-19T10:11:00",
-        "tag": "ab96d2f"
+        "src_sha256": "30a1c4f70b62679d9ba98fd4653d0ad037f50ae3111dd9c8e41904e45ccc0187",
+        "updated": "2026-12-10T16:04:08",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "7e21371fca3d90a373d8a52e2a7def316410717187152d122799318a15510547",
-        "updated": "2026-11-19T10:16:14",
-        "tag": "ab96d2f"
+        "src_sha256": "30a1c4f70b62679d9ba98fd4653d0ad037f50ae3111dd9c8e41904e45ccc0187",
+        "updated": "2026-12-10T16:09:23",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "7e21371fca3d90a373d8a52e2a7def316410717187152d122799318a15510547",
-        "updated": "2026-11-19T10:21:16",
-        "tag": "ab96d2f"
+        "src_sha256": "30a1c4f70b62679d9ba98fd4653d0ad037f50ae3111dd9c8e41904e45ccc0187",
+        "updated": "2026-12-10T16:14:25",
+        "tag": "da7834d"
       }
     },
     "c_examples.markdown": {
       "it": {
-        "src_sha256": "50cfa0be680e90d6bfcca59617e50c56316c7039d50db354e29f2064c905e2c5",
-        "updated": "2026-10-13T07:35:39",
-        "tag": "8dbca9c"
+        "src_sha256": "d0a306e3ec21350b6582cc40aaee487d8b0a027582c87e90d7777bc483e57376",
+        "updated": "2026-12-10T16:14:43",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "50cfa0be680e90d6bfcca59617e50c56316c7039d50db354e29f2064c905e2c5",
-        "updated": "2026-10-13T07:35:59",
-        "tag": "8dbca9c"
+        "src_sha256": "d0a306e3ec21350b6582cc40aaee487d8b0a027582c87e90d7777bc483e57376",
+        "updated": "2026-12-10T16:15:06",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "50cfa0be680e90d6bfcca59617e50c56316c7039d50db354e29f2064c905e2c5",
-        "updated": "2026-10-13T07:36:17",
-        "tag": "8dbca9c"
+        "src_sha256": "d0a306e3ec21350b6582cc40aaee487d8b0a027582c87e90d7777bc483e57376",
+        "updated": "2026-12-10T16:15:26",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "50cfa0be680e90d6bfcca59617e50c56316c7039d50db354e29f2064c905e2c5",
-        "updated": "2026-10-13T07:36:36",
-        "tag": "8dbca9c"
+        "src_sha256": "d0a306e3ec21350b6582cc40aaee487d8b0a027582c87e90d7777bc483e57376",
+        "updated": "2026-12-10T16:15:51",
+        "tag": "da7834d"
       }
     },
     "d_documentation.markdown": {
@@ -784,200 +784,200 @@
   "gemc/home-examples": {
     "_examples/basic/b1.md": {
       "it": {
-        "src_sha256": "d450a88cd6be9513fc745373e10cbfbdadeb19864f247ad86bc448cfdb0f73c0",
-        "updated": "2026-10-13T07:40:52",
-        "tag": "8dbca9c"
+        "src_sha256": "3c257de15655cd7c619c241e8b9befb5b2d70f03671bc9dbf9363ce2d8beb65a",
+        "updated": "2026-12-10T16:45:45",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "d450a88cd6be9513fc745373e10cbfbdadeb19864f247ad86bc448cfdb0f73c0",
-        "updated": "2026-10-13T07:42:09",
-        "tag": "8dbca9c"
+        "src_sha256": "3c257de15655cd7c619c241e8b9befb5b2d70f03671bc9dbf9363ce2d8beb65a",
+        "updated": "2026-12-10T16:46:58",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "d450a88cd6be9513fc745373e10cbfbdadeb19864f247ad86bc448cfdb0f73c0",
-        "updated": "2026-10-13T07:43:20",
-        "tag": "8dbca9c"
+        "src_sha256": "3c257de15655cd7c619c241e8b9befb5b2d70f03671bc9dbf9363ce2d8beb65a",
+        "updated": "2026-12-10T16:48:00",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "d450a88cd6be9513fc745373e10cbfbdadeb19864f247ad86bc448cfdb0f73c0",
-        "updated": "2026-10-13T07:44:38",
-        "tag": "8dbca9c"
+        "src_sha256": "3c257de15655cd7c619c241e8b9befb5b2d70f03671bc9dbf9363ce2d8beb65a",
+        "updated": "2026-12-10T16:49:02",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/b2.md": {
       "it": {
-        "src_sha256": "105fd6a0dc27aa391fdc9a1b15ce13a1c0f714ed0369f5c0cf1188c971d1a0ba",
-        "updated": "2026-10-13T07:46:07",
-        "tag": "8dbca9c"
+        "src_sha256": "32208b2dba88023994fb4802476cf7d1cfdc9d087a3ccb77ed07881248be846c",
+        "updated": "2026-12-10T16:50:11",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "105fd6a0dc27aa391fdc9a1b15ce13a1c0f714ed0369f5c0cf1188c971d1a0ba",
-        "updated": "2026-10-13T07:47:42",
-        "tag": "8dbca9c"
+        "src_sha256": "32208b2dba88023994fb4802476cf7d1cfdc9d087a3ccb77ed07881248be846c",
+        "updated": "2026-12-10T16:51:38",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "105fd6a0dc27aa391fdc9a1b15ce13a1c0f714ed0369f5c0cf1188c971d1a0ba",
-        "updated": "2026-10-13T07:49:00",
-        "tag": "8dbca9c"
+        "src_sha256": "32208b2dba88023994fb4802476cf7d1cfdc9d087a3ccb77ed07881248be846c",
+        "updated": "2026-12-10T16:52:44",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "105fd6a0dc27aa391fdc9a1b15ce13a1c0f714ed0369f5c0cf1188c971d1a0ba",
-        "updated": "2026-10-13T07:50:23",
-        "tag": "8dbca9c"
+        "src_sha256": "32208b2dba88023994fb4802476cf7d1cfdc9d087a3ccb77ed07881248be846c",
+        "updated": "2026-12-10T16:53:49",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/boolean_solids.md": {
       "it": {
-        "src_sha256": "af54ba9fa732ac78001ddd06caddd267bc64428fa2d64b6778c62b48a9459679",
-        "updated": "2026-10-13T07:51:21",
-        "tag": "8dbca9c"
+        "src_sha256": "011eb237150bdf067b214145cf5888ef7c9a66d4669281774445447dfa3d16b4",
+        "updated": "2026-12-10T16:54:34",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "af54ba9fa732ac78001ddd06caddd267bc64428fa2d64b6778c62b48a9459679",
-        "updated": "2026-10-13T07:52:19",
-        "tag": "8dbca9c"
+        "src_sha256": "011eb237150bdf067b214145cf5888ef7c9a66d4669281774445447dfa3d16b4",
+        "updated": "2026-12-10T16:55:25",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "af54ba9fa732ac78001ddd06caddd267bc64428fa2d64b6778c62b48a9459679",
-        "updated": "2026-10-13T08:06:55",
-        "tag": "8dbca9c"
+        "src_sha256": "011eb237150bdf067b214145cf5888ef7c9a66d4669281774445447dfa3d16b4",
+        "updated": "2026-12-10T16:56:08",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "af54ba9fa732ac78001ddd06caddd267bc64428fa2d64b6778c62b48a9459679",
-        "updated": "2026-10-13T08:07:52",
-        "tag": "8dbca9c"
+        "src_sha256": "011eb237150bdf067b214145cf5888ef7c9a66d4669281774445447dfa3d16b4",
+        "updated": "2026-12-10T16:56:51",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/cad.md": {
       "it": {
-        "src_sha256": "c2f0ef0ac0b27d133df049881bb4b3fa9f6bb93436886612b1b6f8b39570729e",
-        "updated": "2026-10-13T08:10:00",
-        "tag": "8dbca9c"
+        "src_sha256": "b848a07e3d1e31d3023d68aa369abd2d826bff2f2daf343d88711e918a1e4d75",
+        "updated": "2026-12-10T16:58:50",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "c2f0ef0ac0b27d133df049881bb4b3fa9f6bb93436886612b1b6f8b39570729e",
-        "updated": "2026-10-13T08:12:26",
-        "tag": "8dbca9c"
+        "src_sha256": "b848a07e3d1e31d3023d68aa369abd2d826bff2f2daf343d88711e918a1e4d75",
+        "updated": "2026-12-10T17:01:05",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "c2f0ef0ac0b27d133df049881bb4b3fa9f6bb93436886612b1b6f8b39570729e",
-        "updated": "2026-10-13T08:14:39",
-        "tag": "8dbca9c"
+        "src_sha256": "b848a07e3d1e31d3023d68aa369abd2d826bff2f2daf343d88711e918a1e4d75",
+        "updated": "2026-12-11T08:59:57",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "c2f0ef0ac0b27d133df049881bb4b3fa9f6bb93436886612b1b6f8b39570729e",
-        "updated": "2026-10-13T08:16:50",
-        "tag": "8dbca9c"
+        "src_sha256": "b848a07e3d1e31d3023d68aa369abd2d826bff2f2daf343d88711e918a1e4d75",
+        "updated": "2026-12-11T09:01:50",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/generator_manipulations.md": {
       "it": {
-        "src_sha256": "006a290e400a979bcc5a4c7b3d5edc3c132d25bb39a336d67228d2556c6ed4ec",
-        "updated": "2026-10-13T08:18:53",
-        "tag": "8dbca9c"
+        "src_sha256": "0f7eeef03bc2bec90deb856d46e0246069f37deebdd35e34afec8f98a38a8900",
+        "updated": "2026-12-11T09:03:42",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "006a290e400a979bcc5a4c7b3d5edc3c132d25bb39a336d67228d2556c6ed4ec",
-        "updated": "2026-10-13T08:21:15",
-        "tag": "8dbca9c"
+        "src_sha256": "0f7eeef03bc2bec90deb856d46e0246069f37deebdd35e34afec8f98a38a8900",
+        "updated": "2026-12-11T09:05:48",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "006a290e400a979bcc5a4c7b3d5edc3c132d25bb39a336d67228d2556c6ed4ec",
-        "updated": "2026-10-13T08:23:28",
-        "tag": "8dbca9c"
+        "src_sha256": "0f7eeef03bc2bec90deb856d46e0246069f37deebdd35e34afec8f98a38a8900",
+        "updated": "2026-12-11T09:07:35",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "006a290e400a979bcc5a4c7b3d5edc3c132d25bb39a336d67228d2556c6ed4ec",
-        "updated": "2026-10-13T08:25:59",
-        "tag": "8dbca9c"
+        "src_sha256": "0f7eeef03bc2bec90deb856d46e0246069f37deebdd35e34afec8f98a38a8900",
+        "updated": "2026-12-11T09:09:18",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/materials.md": {
       "it": {
-        "src_sha256": "fb5c85641022c1071ca93ba50a3684cf3d6e490fef22330bb850afec61bed37a",
-        "updated": "2026-10-13T06:45:26",
-        "tag": "8dbca9c"
+        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
+        "updated": "2026-12-11T09:10:40",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "fb5c85641022c1071ca93ba50a3684cf3d6e490fef22330bb850afec61bed37a",
-        "updated": "2026-10-13T06:46:54",
-        "tag": "8dbca9c"
+        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
+        "updated": "2026-12-11T09:12:08",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "fb5c85641022c1071ca93ba50a3684cf3d6e490fef22330bb850afec61bed37a",
-        "updated": "2026-10-13T06:48:15",
-        "tag": "8dbca9c"
+        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
+        "updated": "2026-12-11T09:13:31",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "fb5c85641022c1071ca93ba50a3684cf3d6e490fef22330bb850afec61bed37a",
-        "updated": "2026-10-13T06:49:39",
-        "tag": "8dbca9c"
+        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
+        "updated": "2026-12-11T09:14:49",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/pyvista.md": {
       "it": {
-        "src_sha256": "b98f529e0f8481ae92120691d5bad24c8d414c6ef00f7738c2634b40c66eee92",
-        "updated": "2026-10-13T06:50:08",
-        "tag": "8dbca9c"
+        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
+        "updated": "2026-12-11T09:15:18",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "b98f529e0f8481ae92120691d5bad24c8d414c6ef00f7738c2634b40c66eee92",
-        "updated": "2026-10-13T06:50:54",
-        "tag": "8dbca9c"
+        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
+        "updated": "2026-12-11T09:15:46",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "b98f529e0f8481ae92120691d5bad24c8d414c6ef00f7738c2634b40c66eee92",
-        "updated": "2026-10-13T06:51:21",
-        "tag": "8dbca9c"
+        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
+        "updated": "2026-12-11T09:16:13",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "b98f529e0f8481ae92120691d5bad24c8d414c6ef00f7738c2634b40c66eee92",
-        "updated": "2026-10-13T06:51:52",
-        "tag": "8dbca9c"
+        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
+        "updated": "2026-12-11T09:16:37",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/scintillator_barrel.md": {
       "it": {
-        "src_sha256": "87bea6293b836ff32e5dd1ad83b2f0ffdf31265143121953bf65ed693032beb0",
-        "updated": "2026-10-13T06:53:28",
-        "tag": "8dbca9c"
+        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
+        "updated": "2026-12-11T09:17:57",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "87bea6293b836ff32e5dd1ad83b2f0ffdf31265143121953bf65ed693032beb0",
-        "updated": "2026-10-13T06:55:08",
-        "tag": "8dbca9c"
+        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
+        "updated": "2026-12-11T09:19:22",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "87bea6293b836ff32e5dd1ad83b2f0ffdf31265143121953bf65ed693032beb0",
-        "updated": "2026-10-13T06:56:57",
-        "tag": "8dbca9c"
+        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
+        "updated": "2026-12-11T09:20:38",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "87bea6293b836ff32e5dd1ad83b2f0ffdf31265143121953bf65ed693032beb0",
-        "updated": "2026-10-13T06:58:18",
-        "tag": "8dbca9c"
+        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
+        "updated": "2026-12-11T09:21:54",
+        "tag": "da7834d"
       }
     },
     "_examples/basic/simple_flux.md": {
       "it": {
-        "src_sha256": "5ec47be16d745394e291aae4c7f5744c729afee02632c78ac8ac2728eb1f2679",
-        "updated": "2026-10-13T06:59:30",
-        "tag": "8dbca9c"
+        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
+        "updated": "2026-12-11T09:22:54",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "5ec47be16d745394e291aae4c7f5744c729afee02632c78ac8ac2728eb1f2679",
-        "updated": "2026-10-13T07:00:47",
-        "tag": "8dbca9c"
+        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
+        "updated": "2026-12-11T09:24:00",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "5ec47be16d745394e291aae4c7f5744c729afee02632c78ac8ac2728eb1f2679",
-        "updated": "2026-10-13T07:01:54",
-        "tag": "8dbca9c"
+        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
+        "updated": "2026-12-11T09:25:01",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "5ec47be16d745394e291aae4c7f5744c729afee02632c78ac8ac2728eb1f2679",
-        "updated": "2026-10-13T07:02:59",
-        "tag": "8dbca9c"
+        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
+        "updated": "2026-12-11T09:25:59",
+        "tag": "da7834d"
       }
     },
     "_examples/clas12/dc.md": {
@@ -1136,156 +1136,156 @@
     },
     "_examples/fields/constant.md": {
       "it": {
-        "src_sha256": "6d1b89aa8305f2decb16c7afd82592f1982cb6b3e4552a5d994809ab14091a5b",
-        "updated": "2026-10-13T10:44:55",
-        "tag": "8dbca9c"
+        "src_sha256": "569984acd08fe62fc0eaf56d8458b28b4e93514d7a618dc82ac253bb9031032e",
+        "updated": "2026-12-11T09:26:27",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "6d1b89aa8305f2decb16c7afd82592f1982cb6b3e4552a5d994809ab14091a5b",
-        "updated": "2026-10-13T10:45:11",
-        "tag": "8dbca9c"
+        "src_sha256": "569984acd08fe62fc0eaf56d8458b28b4e93514d7a618dc82ac253bb9031032e",
+        "updated": "2026-12-11T09:26:53",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "6d1b89aa8305f2decb16c7afd82592f1982cb6b3e4552a5d994809ab14091a5b",
-        "updated": "2026-10-13T10:45:24",
-        "tag": "8dbca9c"
+        "src_sha256": "569984acd08fe62fc0eaf56d8458b28b4e93514d7a618dc82ac253bb9031032e",
+        "updated": "2026-12-11T09:27:24",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "6d1b89aa8305f2decb16c7afd82592f1982cb6b3e4552a5d994809ab14091a5b",
-        "updated": "2026-10-13T10:45:37",
-        "tag": "8dbca9c"
+        "src_sha256": "569984acd08fe62fc0eaf56d8458b28b4e93514d7a618dc82ac253bb9031032e",
+        "updated": "2026-12-11T09:27:49",
+        "tag": "da7834d"
       }
     },
     "_examples/fields/dipole.md": {
       "it": {
-        "src_sha256": "a848171a6f79dab7f514679c894bd1babdcb428f3184cf92cca9d44aff0ad63c",
-        "updated": "2026-10-13T10:45:50",
-        "tag": "8dbca9c"
+        "src_sha256": "75b40f40ee6307dd412826eb934c88987faf0ad7060f6e4ed1dd28fb75bec916",
+        "updated": "2026-12-11T09:28:18",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "a848171a6f79dab7f514679c894bd1babdcb428f3184cf92cca9d44aff0ad63c",
-        "updated": "2026-10-13T10:46:07",
-        "tag": "8dbca9c"
+        "src_sha256": "75b40f40ee6307dd412826eb934c88987faf0ad7060f6e4ed1dd28fb75bec916",
+        "updated": "2026-12-11T09:28:48",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "a848171a6f79dab7f514679c894bd1babdcb428f3184cf92cca9d44aff0ad63c",
-        "updated": "2026-10-13T10:46:21",
-        "tag": "8dbca9c"
+        "src_sha256": "75b40f40ee6307dd412826eb934c88987faf0ad7060f6e4ed1dd28fb75bec916",
+        "updated": "2026-12-11T09:29:14",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "a848171a6f79dab7f514679c894bd1babdcb428f3184cf92cca9d44aff0ad63c",
-        "updated": "2026-10-13T10:46:35",
-        "tag": "8dbca9c"
+        "src_sha256": "75b40f40ee6307dd412826eb934c88987faf0ad7060f6e4ed1dd28fb75bec916",
+        "updated": "2026-12-11T09:29:43",
+        "tag": "da7834d"
       }
     },
     "_examples/fields/solenoid.md": {
       "it": {
-        "src_sha256": "e9845e5dc799a9f8eec47b57a4c212b43e9838da688052553d4232826e84e63f",
-        "updated": "2026-10-13T10:46:49",
-        "tag": "8dbca9c"
+        "src_sha256": "3f7004ffc1238e786bd7032911b0c0f2f95c0c5b9c8792537b5dfdd2d237d608",
+        "updated": "2026-12-11T09:30:16",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "e9845e5dc799a9f8eec47b57a4c212b43e9838da688052553d4232826e84e63f",
-        "updated": "2026-10-13T10:47:06",
-        "tag": "8dbca9c"
+        "src_sha256": "3f7004ffc1238e786bd7032911b0c0f2f95c0c5b9c8792537b5dfdd2d237d608",
+        "updated": "2026-12-11T09:30:48",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "e9845e5dc799a9f8eec47b57a4c212b43e9838da688052553d4232826e84e63f",
-        "updated": "2026-10-13T10:47:27",
-        "tag": "8dbca9c"
+        "src_sha256": "3f7004ffc1238e786bd7032911b0c0f2f95c0c5b9c8792537b5dfdd2d237d608",
+        "updated": "2026-12-11T09:31:15",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "e9845e5dc799a9f8eec47b57a4c212b43e9838da688052553d4232826e84e63f",
-        "updated": "2026-10-13T10:47:41",
-        "tag": "8dbca9c"
+        "src_sha256": "3f7004ffc1238e786bd7032911b0c0f2f95c0c5b9c8792537b5dfdd2d237d608",
+        "updated": "2026-12-11T09:31:48",
+        "tag": "da7834d"
       }
     },
     "_examples/fields/torus.md": {
       "it": {
-        "src_sha256": "bec8d95d37e8e3050df75dc4259f60170ec7b04e6d26281943710fde529e3dc4",
-        "updated": "2026-10-13T10:48:07",
-        "tag": "8dbca9c"
+        "src_sha256": "49e38947b38fe45dfadab2a97d7d5a239d71e477ca26a75087e86e9d9d08442e",
+        "updated": "2026-12-11T09:32:19",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "bec8d95d37e8e3050df75dc4259f60170ec7b04e6d26281943710fde529e3dc4",
-        "updated": "2026-10-13T10:48:23",
-        "tag": "8dbca9c"
+        "src_sha256": "49e38947b38fe45dfadab2a97d7d5a239d71e477ca26a75087e86e9d9d08442e",
+        "updated": "2026-12-11T09:32:52",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "bec8d95d37e8e3050df75dc4259f60170ec7b04e6d26281943710fde529e3dc4",
-        "updated": "2026-10-13T10:48:39",
-        "tag": "8dbca9c"
+        "src_sha256": "49e38947b38fe45dfadab2a97d7d5a239d71e477ca26a75087e86e9d9d08442e",
+        "updated": "2026-12-11T09:33:22",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "bec8d95d37e8e3050df75dc4259f60170ec7b04e6d26281943710fde529e3dc4",
-        "updated": "2026-10-13T10:48:54",
-        "tag": "8dbca9c"
+        "src_sha256": "49e38947b38fe45dfadab2a97d7d5a239d71e477ca26a75087e86e9d9d08442e",
+        "updated": "2026-12-11T09:33:55",
+        "tag": "da7834d"
       }
     },
     "_examples/optical/cherenkov.md": {
       "it": {
-        "src_sha256": "e2067387edef59ed10db9735a42172dcbd8da1f70a5a7d713d7cfc927087be4a",
-        "updated": "2026-10-13T10:49:33",
-        "tag": "8dbca9c"
+        "src_sha256": "e43c72160b03639aa200510fb79da22c3bda28447b48dab5175507b7de66d945",
+        "updated": "2026-12-11T09:35:26",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "e2067387edef59ed10db9735a42172dcbd8da1f70a5a7d713d7cfc927087be4a",
-        "updated": "2026-10-13T10:50:15",
-        "tag": "8dbca9c"
+        "src_sha256": "e43c72160b03639aa200510fb79da22c3bda28447b48dab5175507b7de66d945",
+        "updated": "2026-12-11T09:37:08",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "e2067387edef59ed10db9735a42172dcbd8da1f70a5a7d713d7cfc927087be4a",
-        "updated": "2026-10-13T10:50:55",
-        "tag": "8dbca9c"
+        "src_sha256": "e43c72160b03639aa200510fb79da22c3bda28447b48dab5175507b7de66d945",
+        "updated": "2026-12-11T09:38:33",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "e2067387edef59ed10db9735a42172dcbd8da1f70a5a7d713d7cfc927087be4a",
-        "updated": "2026-10-13T10:51:35",
-        "tag": "8dbca9c"
+        "src_sha256": "e43c72160b03639aa200510fb79da22c3bda28447b48dab5175507b7de66d945",
+        "updated": "2026-12-11T09:40:04",
+        "tag": "da7834d"
       }
     },
     "_examples/optical/mirrors.md": {
       "it": {
-        "src_sha256": "8f9659d49e41027cfdfbed88296abd5d3b900c1941b41516fbe991d354782bc2",
-        "updated": "2026-10-13T10:52:10",
-        "tag": "8dbca9c"
+        "src_sha256": "f6970058909c2657219c939a5f35999d189d5985c5c073ab8a7dc393e4f5c86b",
+        "updated": "2026-12-11T09:41:29",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "8f9659d49e41027cfdfbed88296abd5d3b900c1941b41516fbe991d354782bc2",
-        "updated": "2026-10-13T10:52:50",
-        "tag": "8dbca9c"
+        "src_sha256": "f6970058909c2657219c939a5f35999d189d5985c5c073ab8a7dc393e4f5c86b",
+        "updated": "2026-12-11T09:42:57",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "8f9659d49e41027cfdfbed88296abd5d3b900c1941b41516fbe991d354782bc2",
-        "updated": "2026-10-13T10:53:24",
-        "tag": "8dbca9c"
+        "src_sha256": "f6970058909c2657219c939a5f35999d189d5985c5c073ab8a7dc393e4f5c86b",
+        "updated": "2026-12-11T09:44:13",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "8f9659d49e41027cfdfbed88296abd5d3b900c1941b41516fbe991d354782bc2",
-        "updated": "2026-10-13T10:54:00",
-        "tag": "8dbca9c"
+        "src_sha256": "f6970058909c2657219c939a5f35999d189d5985c5c073ab8a7dc393e4f5c86b",
+        "updated": "2026-12-11T09:45:31",
+        "tag": "da7834d"
       }
     },
     "_examples/optical/parabolic_mirror.md": {
       "it": {
-        "src_sha256": "930489ef3d1fe9a94c63040bdfbef67b2022acc75f2421d415564b82fb58484c",
-        "updated": "2026-10-13T10:54:24",
-        "tag": "8dbca9c"
+        "src_sha256": "98600ec6d35b09cc804be03cfa673ceb623e247c4e2550002061407f1688cba2",
+        "updated": "2026-12-11T09:46:22",
+        "tag": "da7834d"
       },
       "ja": {
-        "src_sha256": "930489ef3d1fe9a94c63040bdfbef67b2022acc75f2421d415564b82fb58484c",
-        "updated": "2026-10-13T10:54:47",
-        "tag": "8dbca9c"
+        "src_sha256": "98600ec6d35b09cc804be03cfa673ceb623e247c4e2550002061407f1688cba2",
+        "updated": "2026-12-11T09:47:19",
+        "tag": "da7834d"
       },
       "fr": {
-        "src_sha256": "930489ef3d1fe9a94c63040bdfbef67b2022acc75f2421d415564b82fb58484c",
-        "updated": "2026-10-13T10:55:17",
-        "tag": "8dbca9c"
+        "src_sha256": "98600ec6d35b09cc804be03cfa673ceb623e247c4e2550002061407f1688cba2",
+        "updated": "2026-12-11T09:48:13",
+        "tag": "da7834d"
       },
       "zh": {
-        "src_sha256": "930489ef3d1fe9a94c63040bdfbef67b2022acc75f2421d415564b82fb58484c",
-        "updated": "2026-10-13T10:55:39",
-        "tag": "8dbca9c"
+        "src_sha256": "98600ec6d35b09cc804be03cfa673ceb623e247c4e2550002061407f1688cba2",
+        "updated": "2026-12-11T09:49:04",
+        "tag": "da7834d"
       }
     }
   },
@@ -1328,13 +1328,13 @@
   "gemc/src-messages": {
     "translations/en.yaml": {
       "it": {
-        "src_sha256": "fa0294a872d5ec62515d7705c740b1fa3ab7304820274d4ec9768cdb04027f39",
-        "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
-        "tag": "0.5-29-gdd746949",
-        "updated": "2026-11-19T14:16:10",
+        "src_sha256": "876aac7a1accffad9bd9b1fedac619ed28768a9e55790766f465310db3b07962",
+        "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+        "tag": "0.5-42-g9c0ac865",
+        "updated": "2026-12-01T10:31:32",
         "complete": true,
-        "translated": 536,
-        "total": 536,
+        "translated": 531,
+        "total": 531,
         "messages": {
           "\n%1 Event Number:  %2\n%3 Thread ID:  %4\n%5 Time Stamp:  %6": {
             "src_sha256": "e517ee941c1b71fe892ee908efa0b9f88051cbf4eefd48a2784ba49a6d75879f",
@@ -1441,16 +1441,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:40:49"
           },
-          "%1 %2 [%3], for run %4 closing connection for gstreamer %5": {
-            "src_sha256": "c083bdebf2d8da6e9c3b3edb5b07b497ba5e45361f2ceef78ece9b9302064cc2",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:40:49"
-          },
-          "%1 %2 for run %3 closing connection for gstreamer %4": {
-            "src_sha256": "ddacbe04f5835e542c936a36133e4d65204b938e68fef7d6a8155c2923189a77",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:40:49"
-          },
           "%1 GElectronic with identity <%2> in TT map": {
             "src_sha256": "2035a58b5e86654b30151ebb7c2ed18da31e203c7a65b98d61737af70981ffac",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -1538,16 +1528,6 @@
           },
           "%1 gstreamer_map is null in thread %2 - cannot close connections.": {
             "src_sha256": "91522cfceb3079de78065b918b71d44a5ef4ab96e043d55da41566437027385e",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:40:49"
-          },
-          "%1 gstreamer_run_map is null in master thread  - cannot open connections.": {
-            "src_sha256": "47c491d733832bc0cb4922d2be82c40be12f215965b6fcd314b979760b3fbdd6",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:40:49"
-          },
-          "%1 gstreamer_threads_map is null in thread %2 - cannot open connections.": {
-            "src_sha256": "6ad2303b17f8699e9fd298665f50c4edb30b4e7f7fbcea1902b4359ab91ca7c8",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:40:49"
           },
@@ -1826,11 +1806,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:43:40"
           },
-          "%1Master Thread: opening connection for %2%3%4 for run %5. Number of events to be processed: %6": {
-            "src_sha256": "2d2760bdc9a3dce9b16a18bf3ac1a6a40e301e23ef4834a3e81a044ed7207565",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:43:40"
-          },
           "%1New": {
             "src_sha256": "22d89a4c66e320946b0d769497e71a261bc1096b834367fcfd50e9d2d53b7754",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -1838,11 +1813,6 @@
           },
           "%1View and Utilities tabs added.": {
             "src_sha256": "0b2bfeddc2afb807da51d782eb2620332909c805dee167356c076354b25c80ba",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:43:40"
-          },
-          "%1Worker thread [%2]: opening connection for %3%4%5 for run %6. Number of events to be processed: %7": {
-            "src_sha256": "3371226ecf382d7e2ec17003ae80d38cfbb509aa9a3cd9f30fc028915d211ce5",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:43:40"
           },
@@ -2086,16 +2056,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:44:28"
           },
-          "Defining run gstreamers for run %1": {
-            "src_sha256": "c3185e87fe41422ba6766c3aa8b24f7558873cc0adf2a83dd0d5c8a216c7fc8f",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:44:28"
-          },
-          "Defining thread gstreamers for run %1 in thread %2": {
-            "src_sha256": "0fc2228047cf178d98dfc65eadcc90cca28861a8bbf08a4eb82ca8dde0198acc",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:44:28"
-          },
           "Dependencies are not being resolved: their number should diminish. Above are the Outstanding gmaterials": {
             "src_sha256": "4ec1b1bdde0c4e5ac546e3ead58dcdc57619636612a917ab483bcfe79996b94e",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -2181,11 +2141,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:44:28"
           },
-          "Error: can't open run weights input file >%1<. Check your spelling. Exiting.": {
-            "src_sha256": "9ac7f18cd520bda554d127535524e338e3be33213243406342ae15add4df8626",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:44:28"
-          },
           "EventDispenser initialized with %1 events distributed among %2 runs:": {
             "src_sha256": "381bcd32b7dc25b1235952d2e44ae225bb73f1b6c2019064c4327ec33d787d87",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -2218,11 +2173,6 @@
           },
           "Factory pointer <%1> is nullptr": {
             "src_sha256": "5ff099e6dfa20b6f7e3c3a219a788b291e2e0f5d5cc910121f909358759664e3",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:44:28"
-          },
-          "Failed to close connection for GStreamer %1 in master thread": {
-            "src_sha256": "9746901d0dc025dafa2b5ee7b6e72cbc1fac143abb222afb36e5727eb80f8b13",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:44:28"
           },
@@ -2263,11 +2213,6 @@
           },
           "Failed to open connection for GStreamer %1 in thread %2": {
             "src_sha256": "a7ac3600577cdda262026ff15c4a8f9bd19e9143f32e265129dbf7118839c818",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:44:28"
-          },
-          "Failed to open connection for GStreamer in master thread %1": {
-            "src_sha256": "41a2734e225ac4030bd8e3cb2b956b4495e8c6368e1be647b0a76b037f385feb",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:44:28"
           },
@@ -3271,11 +3216,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:54:57"
           },
-          "Run weights sum to %1 (must be > 0). Check your run weights file.": {
-            "src_sha256": "4b1c5604aaf6e2b0064c9862fc3a4779fc9386617101d4f9d300d25ad2b297d9",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:54:57"
-          },
           "Running /geometry/test/run with %1 points.": {
             "src_sha256": "fd9975dfda7ea5c87eb42fe5436535f97ecf597861a988436bb8ad7cbdb82d9b",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -4015,17 +3955,52 @@
             "src_sha256": "774f38af198f76872e6057a2f024736967ec02f29d1ee0ee9a330c173cf12761",
             "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
             "updated": "2026-11-19T14:16:10"
+          },
+          "%1 startup failed for run %2 with variation %3: %4": {
+            "src_sha256": "ba9e012b9e7bf38485fa3a308a393a8e4e540abf30d857890a41630edc9058fd",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "%1 translation table failed for run %2 with variation %3: %4": {
+            "src_sha256": "142bafd3c020345c00edaa92784889219d2bf627fb01c08c38d41c995e47288c",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "RUN_WEIGHTS error: Cannot open %1.": {
+            "src_sha256": "693cdde3e27938165a4d83fb4548bebaa85b57c7d35719e7fbc721d3688235ae",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "RUN_WEIGHTS error: Empty file %1 (job run %2).": {
+            "src_sha256": "78b62b4c81fa765f890e3ebdd21a2b2caf070d4756edc0b3e3ab98b0dff793bc",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "RUN_WEIGHTS error: Invalid run number in %1.": {
+            "src_sha256": "64a18a8130045c65a80e5a8135f0f8c06c5e96cbf472f1c07f4c997c21ac43b4",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "RUN_WEIGHTS error: Missing or invalid weight for run %1 in %2.": {
+            "src_sha256": "02e80a2b2900d1fb0d3e99b6dafb5bfdf33620e852e95ff3c82ba3dfb6f12f79",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
+          },
+          "RUN_WEIGHTS error: Weights in %1 must have a finite positive sum.": {
+            "src_sha256": "35e703ab84bbeaa71fd9b8f93ac5abb024342cde43881142599fafef8ee47396",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:32"
           }
         }
       },
       "ja": {
-        "src_sha256": "fa0294a872d5ec62515d7705c740b1fa3ab7304820274d4ec9768cdb04027f39",
-        "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
-        "tag": "0.5-29-gdd746949",
-        "updated": "2026-11-19T14:16:22",
+        "src_sha256": "876aac7a1accffad9bd9b1fedac619ed28768a9e55790766f465310db3b07962",
+        "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+        "tag": "0.5-42-g9c0ac865",
+        "updated": "2026-12-01T10:31:50",
         "complete": true,
-        "translated": 536,
-        "total": 536,
+        "translated": 531,
+        "total": 531,
         "messages": {
           "\n%1 Event Number:  %2\n%3 Thread ID:  %4\n%5 Time Stamp:  %6": {
             "src_sha256": "e517ee941c1b71fe892ee908efa0b9f88051cbf4eefd48a2784ba49a6d75879f",
@@ -4132,16 +4107,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:58:54"
           },
-          "%1 %2 [%3], for run %4 closing connection for gstreamer %5": {
-            "src_sha256": "c083bdebf2d8da6e9c3b3edb5b07b497ba5e45361f2ceef78ece9b9302064cc2",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:58:54"
-          },
-          "%1 %2 for run %3 closing connection for gstreamer %4": {
-            "src_sha256": "ddacbe04f5835e542c936a36133e4d65204b938e68fef7d6a8155c2923189a77",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:58:54"
-          },
           "%1 GElectronic with identity <%2> in TT map": {
             "src_sha256": "2035a58b5e86654b30151ebb7c2ed18da31e203c7a65b98d61737af70981ffac",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -4229,16 +4194,6 @@
           },
           "%1 gstreamer_map is null in thread %2 - cannot close connections.": {
             "src_sha256": "91522cfceb3079de78065b918b71d44a5ef4ab96e043d55da41566437027385e",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:58:54"
-          },
-          "%1 gstreamer_run_map is null in master thread  - cannot open connections.": {
-            "src_sha256": "47c491d733832bc0cb4922d2be82c40be12f215965b6fcd314b979760b3fbdd6",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T12:58:54"
-          },
-          "%1 gstreamer_threads_map is null in thread %2 - cannot open connections.": {
-            "src_sha256": "6ad2303b17f8699e9fd298665f50c4edb30b4e7f7fbcea1902b4359ab91ca7c8",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T12:58:54"
           },
@@ -4517,11 +4472,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:01:11"
           },
-          "%1Master Thread: opening connection for %2%3%4 for run %5. Number of events to be processed: %6": {
-            "src_sha256": "2d2760bdc9a3dce9b16a18bf3ac1a6a40e301e23ef4834a3e81a044ed7207565",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:01:11"
-          },
           "%1New": {
             "src_sha256": "22d89a4c66e320946b0d769497e71a261bc1096b834367fcfd50e9d2d53b7754",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -4529,11 +4479,6 @@
           },
           "%1View and Utilities tabs added.": {
             "src_sha256": "0b2bfeddc2afb807da51d782eb2620332909c805dee167356c076354b25c80ba",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:01:11"
-          },
-          "%1Worker thread [%2]: opening connection for %3%4%5 for run %6. Number of events to be processed: %7": {
-            "src_sha256": "3371226ecf382d7e2ec17003ae80d38cfbb509aa9a3cd9f30fc028915d211ce5",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:01:11"
           },
@@ -4777,16 +4722,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:02:23"
           },
-          "Defining run gstreamers for run %1": {
-            "src_sha256": "c3185e87fe41422ba6766c3aa8b24f7558873cc0adf2a83dd0d5c8a216c7fc8f",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:02:23"
-          },
-          "Defining thread gstreamers for run %1 in thread %2": {
-            "src_sha256": "0fc2228047cf178d98dfc65eadcc90cca28861a8bbf08a4eb82ca8dde0198acc",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:02:23"
-          },
           "Dependencies are not being resolved: their number should diminish. Above are the Outstanding gmaterials": {
             "src_sha256": "4ec1b1bdde0c4e5ac546e3ead58dcdc57619636612a917ab483bcfe79996b94e",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -4872,11 +4807,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:02:23"
           },
-          "Error: can't open run weights input file >%1<. Check your spelling. Exiting.": {
-            "src_sha256": "9ac7f18cd520bda554d127535524e338e3be33213243406342ae15add4df8626",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:02:23"
-          },
           "EventDispenser initialized with %1 events distributed among %2 runs:": {
             "src_sha256": "381bcd32b7dc25b1235952d2e44ae225bb73f1b6c2019064c4327ec33d787d87",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -4909,11 +4839,6 @@
           },
           "Factory pointer <%1> is nullptr": {
             "src_sha256": "5ff099e6dfa20b6f7e3c3a219a788b291e2e0f5d5cc910121f909358759664e3",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:02:23"
-          },
-          "Failed to close connection for GStreamer %1 in master thread": {
-            "src_sha256": "9746901d0dc025dafa2b5ee7b6e72cbc1fac143abb222afb36e5727eb80f8b13",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:02:23"
           },
@@ -4954,11 +4879,6 @@
           },
           "Failed to open connection for GStreamer %1 in thread %2": {
             "src_sha256": "a7ac3600577cdda262026ff15c4a8f9bd19e9143f32e265129dbf7118839c818",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T13:02:23"
-          },
-          "Failed to open connection for GStreamer in master thread %1": {
-            "src_sha256": "41a2734e225ac4030bd8e3cb2b956b4495e8c6368e1be647b0a76b037f385feb",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T13:02:23"
           },
@@ -5962,11 +5882,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:14:49"
           },
-          "Run weights sum to %1 (must be > 0). Check your run weights file.": {
-            "src_sha256": "4b1c5604aaf6e2b0064c9862fc3a4779fc9386617101d4f9d300d25ad2b297d9",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:14:49"
-          },
           "Running /geometry/test/run with %1 points.": {
             "src_sha256": "fd9975dfda7ea5c87eb42fe5436535f97ecf597861a988436bb8ad7cbdb82d9b",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -6706,17 +6621,52 @@
             "src_sha256": "774f38af198f76872e6057a2f024736967ec02f29d1ee0ee9a330c173cf12761",
             "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
             "updated": "2026-11-19T14:16:22"
+          },
+          "%1 startup failed for run %2 with variation %3: %4": {
+            "src_sha256": "ba9e012b9e7bf38485fa3a308a393a8e4e540abf30d857890a41630edc9058fd",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "%1 translation table failed for run %2 with variation %3: %4": {
+            "src_sha256": "142bafd3c020345c00edaa92784889219d2bf627fb01c08c38d41c995e47288c",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "RUN_WEIGHTS error: Cannot open %1.": {
+            "src_sha256": "693cdde3e27938165a4d83fb4548bebaa85b57c7d35719e7fbc721d3688235ae",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "RUN_WEIGHTS error: Empty file %1 (job run %2).": {
+            "src_sha256": "78b62b4c81fa765f890e3ebdd21a2b2caf070d4756edc0b3e3ab98b0dff793bc",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "RUN_WEIGHTS error: Invalid run number in %1.": {
+            "src_sha256": "64a18a8130045c65a80e5a8135f0f8c06c5e96cbf472f1c07f4c997c21ac43b4",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "RUN_WEIGHTS error: Missing or invalid weight for run %1 in %2.": {
+            "src_sha256": "02e80a2b2900d1fb0d3e99b6dafb5bfdf33620e852e95ff3c82ba3dfb6f12f79",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
+          },
+          "RUN_WEIGHTS error: Weights in %1 must have a finite positive sum.": {
+            "src_sha256": "35e703ab84bbeaa71fd9b8f93ac5abb024342cde43881142599fafef8ee47396",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:31:50"
           }
         }
       },
       "fr": {
-        "src_sha256": "fa0294a872d5ec62515d7705c740b1fa3ab7304820274d4ec9768cdb04027f39",
-        "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
-        "tag": "0.5-29-gdd746949",
-        "updated": "2026-11-19T14:16:38",
+        "src_sha256": "876aac7a1accffad9bd9b1fedac619ed28768a9e55790766f465310db3b07962",
+        "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+        "tag": "0.5-42-g9c0ac865",
+        "updated": "2026-12-01T10:32:06",
         "complete": true,
-        "translated": 536,
-        "total": 536,
+        "translated": 531,
+        "total": 531,
         "messages": {
           "\n%1 Event Number:  %2\n%3 Thread ID:  %4\n%5 Time Stamp:  %6": {
             "src_sha256": "e517ee941c1b71fe892ee908efa0b9f88051cbf4eefd48a2784ba49a6d75879f",
@@ -6823,16 +6773,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:18:28"
           },
-          "%1 %2 [%3], for run %4 closing connection for gstreamer %5": {
-            "src_sha256": "c083bdebf2d8da6e9c3b3edb5b07b497ba5e45361f2ceef78ece9b9302064cc2",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:18:28"
-          },
-          "%1 %2 for run %3 closing connection for gstreamer %4": {
-            "src_sha256": "ddacbe04f5835e542c936a36133e4d65204b938e68fef7d6a8155c2923189a77",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:18:28"
-          },
           "%1 GElectronic with identity <%2> in TT map": {
             "src_sha256": "2035a58b5e86654b30151ebb7c2ed18da31e203c7a65b98d61737af70981ffac",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -6920,16 +6860,6 @@
           },
           "%1 gstreamer_map is null in thread %2 - cannot close connections.": {
             "src_sha256": "91522cfceb3079de78065b918b71d44a5ef4ab96e043d55da41566437027385e",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:18:28"
-          },
-          "%1 gstreamer_run_map is null in master thread  - cannot open connections.": {
-            "src_sha256": "47c491d733832bc0cb4922d2be82c40be12f215965b6fcd314b979760b3fbdd6",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:18:28"
-          },
-          "%1 gstreamer_threads_map is null in thread %2 - cannot open connections.": {
-            "src_sha256": "6ad2303b17f8699e9fd298665f50c4edb30b4e7f7fbcea1902b4359ab91ca7c8",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:18:28"
           },
@@ -7208,11 +7138,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:20:27"
           },
-          "%1Master Thread: opening connection for %2%3%4 for run %5. Number of events to be processed: %6": {
-            "src_sha256": "2d2760bdc9a3dce9b16a18bf3ac1a6a40e301e23ef4834a3e81a044ed7207565",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:20:27"
-          },
           "%1New": {
             "src_sha256": "22d89a4c66e320946b0d769497e71a261bc1096b834367fcfd50e9d2d53b7754",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -7220,11 +7145,6 @@
           },
           "%1View and Utilities tabs added.": {
             "src_sha256": "0b2bfeddc2afb807da51d782eb2620332909c805dee167356c076354b25c80ba",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:20:27"
-          },
-          "%1Worker thread [%2]: opening connection for %3%4%5 for run %6. Number of events to be processed: %7": {
-            "src_sha256": "3371226ecf382d7e2ec17003ae80d38cfbb509aa9a3cd9f30fc028915d211ce5",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:20:27"
           },
@@ -7468,16 +7388,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:21:30"
           },
-          "Defining run gstreamers for run %1": {
-            "src_sha256": "c3185e87fe41422ba6766c3aa8b24f7558873cc0adf2a83dd0d5c8a216c7fc8f",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:21:30"
-          },
-          "Defining thread gstreamers for run %1 in thread %2": {
-            "src_sha256": "0fc2228047cf178d98dfc65eadcc90cca28861a8bbf08a4eb82ca8dde0198acc",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:21:30"
-          },
           "Dependencies are not being resolved: their number should diminish. Above are the Outstanding gmaterials": {
             "src_sha256": "4ec1b1bdde0c4e5ac546e3ead58dcdc57619636612a917ab483bcfe79996b94e",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -7563,11 +7473,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:21:30"
           },
-          "Error: can't open run weights input file >%1<. Check your spelling. Exiting.": {
-            "src_sha256": "9ac7f18cd520bda554d127535524e338e3be33213243406342ae15add4df8626",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:21:30"
-          },
           "EventDispenser initialized with %1 events distributed among %2 runs:": {
             "src_sha256": "381bcd32b7dc25b1235952d2e44ae225bb73f1b6c2019064c4327ec33d787d87",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -7600,11 +7505,6 @@
           },
           "Factory pointer <%1> is nullptr": {
             "src_sha256": "5ff099e6dfa20b6f7e3c3a219a788b291e2e0f5d5cc910121f909358759664e3",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:21:30"
-          },
-          "Failed to close connection for GStreamer %1 in master thread": {
-            "src_sha256": "9746901d0dc025dafa2b5ee7b6e72cbc1fac143abb222afb36e5727eb80f8b13",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:21:30"
           },
@@ -7645,11 +7545,6 @@
           },
           "Failed to open connection for GStreamer %1 in thread %2": {
             "src_sha256": "a7ac3600577cdda262026ff15c4a8f9bd19e9143f32e265129dbf7118839c818",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:21:30"
-          },
-          "Failed to open connection for GStreamer in master thread %1": {
-            "src_sha256": "41a2734e225ac4030bd8e3cb2b956b4495e8c6368e1be647b0a76b037f385feb",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:21:30"
           },
@@ -8653,11 +8548,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:27:01"
           },
-          "Run weights sum to %1 (must be > 0). Check your run weights file.": {
-            "src_sha256": "4b1c5604aaf6e2b0064c9862fc3a4779fc9386617101d4f9d300d25ad2b297d9",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:27:01"
-          },
           "Running /geometry/test/run with %1 points.": {
             "src_sha256": "fd9975dfda7ea5c87eb42fe5436535f97ecf597861a988436bb8ad7cbdb82d9b",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -9397,17 +9287,52 @@
             "src_sha256": "774f38af198f76872e6057a2f024736967ec02f29d1ee0ee9a330c173cf12761",
             "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
             "updated": "2026-11-19T14:16:38"
+          },
+          "%1 startup failed for run %2 with variation %3: %4": {
+            "src_sha256": "ba9e012b9e7bf38485fa3a308a393a8e4e540abf30d857890a41630edc9058fd",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "%1 translation table failed for run %2 with variation %3: %4": {
+            "src_sha256": "142bafd3c020345c00edaa92784889219d2bf627fb01c08c38d41c995e47288c",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "RUN_WEIGHTS error: Cannot open %1.": {
+            "src_sha256": "693cdde3e27938165a4d83fb4548bebaa85b57c7d35719e7fbc721d3688235ae",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "RUN_WEIGHTS error: Empty file %1 (job run %2).": {
+            "src_sha256": "78b62b4c81fa765f890e3ebdd21a2b2caf070d4756edc0b3e3ab98b0dff793bc",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "RUN_WEIGHTS error: Invalid run number in %1.": {
+            "src_sha256": "64a18a8130045c65a80e5a8135f0f8c06c5e96cbf472f1c07f4c997c21ac43b4",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "RUN_WEIGHTS error: Missing or invalid weight for run %1 in %2.": {
+            "src_sha256": "02e80a2b2900d1fb0d3e99b6dafb5bfdf33620e852e95ff3c82ba3dfb6f12f79",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
+          },
+          "RUN_WEIGHTS error: Weights in %1 must have a finite positive sum.": {
+            "src_sha256": "35e703ab84bbeaa71fd9b8f93ac5abb024342cde43881142599fafef8ee47396",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:06"
           }
         }
       },
       "zh": {
-        "src_sha256": "fa0294a872d5ec62515d7705c740b1fa3ab7304820274d4ec9768cdb04027f39",
-        "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
-        "tag": "0.5-29-gdd746949",
-        "updated": "2026-11-19T14:16:48",
+        "src_sha256": "876aac7a1accffad9bd9b1fedac619ed28768a9e55790766f465310db3b07962",
+        "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+        "tag": "0.5-42-g9c0ac865",
+        "updated": "2026-12-01T10:32:24",
         "complete": true,
-        "translated": 536,
-        "total": 536,
+        "translated": 531,
+        "total": 531,
         "messages": {
           "\n%1 Event Number:  %2\n%3 Thread ID:  %4\n%5 Time Stamp:  %6": {
             "src_sha256": "e517ee941c1b71fe892ee908efa0b9f88051cbf4eefd48a2784ba49a6d75879f",
@@ -9514,16 +9439,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:29:56"
           },
-          "%1 %2 [%3], for run %4 closing connection for gstreamer %5": {
-            "src_sha256": "c083bdebf2d8da6e9c3b3edb5b07b497ba5e45361f2ceef78ece9b9302064cc2",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:29:56"
-          },
-          "%1 %2 for run %3 closing connection for gstreamer %4": {
-            "src_sha256": "ddacbe04f5835e542c936a36133e4d65204b938e68fef7d6a8155c2923189a77",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:29:56"
-          },
           "%1 GElectronic with identity <%2> in TT map": {
             "src_sha256": "2035a58b5e86654b30151ebb7c2ed18da31e203c7a65b98d61737af70981ffac",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -9611,16 +9526,6 @@
           },
           "%1 gstreamer_map is null in thread %2 - cannot close connections.": {
             "src_sha256": "91522cfceb3079de78065b918b71d44a5ef4ab96e043d55da41566437027385e",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:29:56"
-          },
-          "%1 gstreamer_run_map is null in master thread  - cannot open connections.": {
-            "src_sha256": "47c491d733832bc0cb4922d2be82c40be12f215965b6fcd314b979760b3fbdd6",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:29:56"
-          },
-          "%1 gstreamer_threads_map is null in thread %2 - cannot open connections.": {
-            "src_sha256": "6ad2303b17f8699e9fd298665f50c4edb30b4e7f7fbcea1902b4359ab91ca7c8",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:29:56"
           },
@@ -9899,11 +9804,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:31:51"
           },
-          "%1Master Thread: opening connection for %2%3%4 for run %5. Number of events to be processed: %6": {
-            "src_sha256": "2d2760bdc9a3dce9b16a18bf3ac1a6a40e301e23ef4834a3e81a044ed7207565",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:31:51"
-          },
           "%1New": {
             "src_sha256": "22d89a4c66e320946b0d769497e71a261bc1096b834367fcfd50e9d2d53b7754",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -9911,11 +9811,6 @@
           },
           "%1View and Utilities tabs added.": {
             "src_sha256": "0b2bfeddc2afb807da51d782eb2620332909c805dee167356c076354b25c80ba",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:31:51"
-          },
-          "%1Worker thread [%2]: opening connection for %3%4%5 for run %6. Number of events to be processed: %7": {
-            "src_sha256": "3371226ecf382d7e2ec17003ae80d38cfbb509aa9a3cd9f30fc028915d211ce5",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:31:51"
           },
@@ -10159,16 +10054,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:32:48"
           },
-          "Defining run gstreamers for run %1": {
-            "src_sha256": "c3185e87fe41422ba6766c3aa8b24f7558873cc0adf2a83dd0d5c8a216c7fc8f",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:32:48"
-          },
-          "Defining thread gstreamers for run %1 in thread %2": {
-            "src_sha256": "0fc2228047cf178d98dfc65eadcc90cca28861a8bbf08a4eb82ca8dde0198acc",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:32:48"
-          },
           "Dependencies are not being resolved: their number should diminish. Above are the Outstanding gmaterials": {
             "src_sha256": "4ec1b1bdde0c4e5ac546e3ead58dcdc57619636612a917ab483bcfe79996b94e",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -10254,11 +10139,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:32:48"
           },
-          "Error: can't open run weights input file >%1<. Check your spelling. Exiting.": {
-            "src_sha256": "9ac7f18cd520bda554d127535524e338e3be33213243406342ae15add4df8626",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:32:48"
-          },
           "EventDispenser initialized with %1 events distributed among %2 runs:": {
             "src_sha256": "381bcd32b7dc25b1235952d2e44ae225bb73f1b6c2019064c4327ec33d787d87",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -10291,11 +10171,6 @@
           },
           "Factory pointer <%1> is nullptr": {
             "src_sha256": "5ff099e6dfa20b6f7e3c3a219a788b291e2e0f5d5cc910121f909358759664e3",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:32:48"
-          },
-          "Failed to close connection for GStreamer %1 in master thread": {
-            "src_sha256": "9746901d0dc025dafa2b5ee7b6e72cbc1fac143abb222afb36e5727eb80f8b13",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:32:48"
           },
@@ -10336,11 +10211,6 @@
           },
           "Failed to open connection for GStreamer %1 in thread %2": {
             "src_sha256": "a7ac3600577cdda262026ff15c4a8f9bd19e9143f32e265129dbf7118839c818",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:32:48"
-          },
-          "Failed to open connection for GStreamer in master thread %1": {
-            "src_sha256": "41a2734e225ac4030bd8e3cb2b956b4495e8c6368e1be647b0a76b037f385feb",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:32:48"
           },
@@ -11344,11 +11214,6 @@
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
             "updated": "2026-10-13T14:38:22"
           },
-          "Run weights sum to %1 (must be > 0). Check your run weights file.": {
-            "src_sha256": "4b1c5604aaf6e2b0064c9862fc3a4779fc9386617101d4f9d300d25ad2b297d9",
-            "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
-            "updated": "2026-10-13T14:38:22"
-          },
           "Running /geometry/test/run with %1 points.": {
             "src_sha256": "fd9975dfda7ea5c87eb42fe5436535f97ecf597861a988436bb8ad7cbdb82d9b",
             "source_commit": "7c6dc8979755c58e6fb8b84aeb90f279bff3f5f8",
@@ -12088,6 +11953,41 @@
             "src_sha256": "774f38af198f76872e6057a2f024736967ec02f29d1ee0ee9a330c173cf12761",
             "source_commit": "dd7469496ff0f45fa4f256c52f44f2f02492befb",
             "updated": "2026-11-19T14:16:48"
+          },
+          "%1 startup failed for run %2 with variation %3: %4": {
+            "src_sha256": "ba9e012b9e7bf38485fa3a308a393a8e4e540abf30d857890a41630edc9058fd",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "%1 translation table failed for run %2 with variation %3: %4": {
+            "src_sha256": "142bafd3c020345c00edaa92784889219d2bf627fb01c08c38d41c995e47288c",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "RUN_WEIGHTS error: Cannot open %1.": {
+            "src_sha256": "693cdde3e27938165a4d83fb4548bebaa85b57c7d35719e7fbc721d3688235ae",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "RUN_WEIGHTS error: Empty file %1 (job run %2).": {
+            "src_sha256": "78b62b4c81fa765f890e3ebdd21a2b2caf070d4756edc0b3e3ab98b0dff793bc",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "RUN_WEIGHTS error: Invalid run number in %1.": {
+            "src_sha256": "64a18a8130045c65a80e5a8135f0f8c06c5e96cbf472f1c07f4c997c21ac43b4",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "RUN_WEIGHTS error: Missing or invalid weight for run %1 in %2.": {
+            "src_sha256": "02e80a2b2900d1fb0d3e99b6dafb5bfdf33620e852e95ff3c82ba3dfb6f12f79",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
+          },
+          "RUN_WEIGHTS error: Weights in %1 must have a finite positive sum.": {
+            "src_sha256": "35e703ab84bbeaa71fd9b8f93ac5abb024342cde43881142599fafef8ee47396",
+            "source_commit": "9c0ac8658f25411cc5ba18dbb19c15052df0d817",
+            "updated": "2026-12-01T10:32:24"
           }
         }
       }

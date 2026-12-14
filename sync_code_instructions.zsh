@@ -23,6 +23,7 @@ typeset -A codes_inst=(
 	casetta.md "casetta"
 	threadscaling.md "gemc/ThreadScale"
 	tech_note.md "pubs/notes/clas12_notes"
+	geant4_tutorials_slides.md "geant4-tutorials/presentations/mauri"
 )
 
 

@@ -19,7 +19,16 @@ config="/opt/projects/cronjobs/to_translate.yaml"
 # claude + codex live in Homebrew's bin; make sure they're found under cron's minimal PATH.
 export PATH="/opt/homebrew/bin:$PATH"
 
-# pyyaml comes from this venv (same one the other jobs use).
-source "$HOME/venv/yaml/bin/activate"
+# Use a dedicated venv; the shared yaml environment may reference a removed Python.
+venv="$HOME/venv/translations"
+python="$venv/bin/python3"
+if [[ ! -x "$python" ]]; then
+    print -u2 -- "Creating translation virtual environment in $venv"
+    python3 -m venv "$venv"
+fi
+if ! "$python" -c 'import yaml' 2>/dev/null; then
+    print -u2 -- "Installing missing PyYAML in $venv"
+    "$python" -m pip install pyyaml
+fi
 
-python3 "$tool" --config "$config" "$@"
+"$python" "$tool" --config "$config" "$@"
