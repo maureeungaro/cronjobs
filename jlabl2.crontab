@@ -11,7 +11,7 @@ MAILTO=ungaro@jlab.org
 # |  |  |  |  |
 # *  *  *  *  * command to be executed
 
-# stage artifacts in /work - notice because of firewall this only can only be done on jlabl2
+# Stage AlmaLinux artifacts and Geant4 datasets in /work; firewall access requires jlabl2.
 cj=/home/ungaro/cronjobs
 rll=/home/ungaro/cronjobs/run_with_lock_and_log.zsh
 2        *   * * *  $rll $cj/update_mauriplots_jlabl2.zsh

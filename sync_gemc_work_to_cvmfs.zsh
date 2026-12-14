@@ -3,30 +3,29 @@ set -euo pipefail
 
 usage() {
 	cat <<'EOF'
-sync_staged_to_cvmfs.zsh - Sync staged artifacts + experiments into /scigroup CVMFS locations.
+sync_gemc_work_to_cvmfs.zsh - Sync complete staged GEMC installations into /scigroup CVMFS locations.
 
 Reads from:
-  <workdir>/stage/<distro>/clas12Tags/<gt>/experiments
-  <workdir>/stage/<distro>/mlibrary/<mt>
+  <workdir>/stage/<distro>/clas12Tags/<gt>
 
 Writes to:
-  expdir[<distro>] (<gt>/experiments)
-  and to the matching <root>/mlibrary/<mt>
+  /scigroup/cvmfs/geant4/g4install/<platform>/clas12Tags/<gt>
 
 Usage:
-  sync_staged_to_cvmfs.zsh [options]
+  sync_gemc_work_to_cvmfs.zsh [options]
 
 Options:
   -w, --workdir DIR     Working directory (default: /work/clas12/ungaro/tmp)
-  -d, --distros LIST    Comma-separated list (default: fedora,almalinux)
+  -d, --distros LIST    Comma-separated list (default: almalinux-9.4,almalinux-10)
       --gt TAG          gemc tag (default: dev)
-      --mt TAG          mlibrary tag (default: dev)
       --dry-run         Print actions, do not modify filesystem
   -h, --help            Show this help
 
 Notes:
   - Prefers rsync. If rsync is missing, this script will error (install rsync).
-  - Uses rsync --delete to emulate prune_not_in_repo + copy behavior.
+  - Copies the complete install, including libraries, fields, and staged Geant4 datasets.
+  - Mirrors experiments with rsync --delete; preserves other existing installation files.
+  - Performs no downloads. Run the staging script on jlabl2 first.
 EOF
 }
 
@@ -36,16 +35,13 @@ EOF
 dry_run=0
 workdir=/work/clas12/ungaro/tmp
 repo_name=clas12Tags
-distros_csv="fedora,almalinux"
+distros_csv="almalinux-9.4,almalinux-10"
 
 gt="dev"   # gemc tag
-mt="dev"   # mlibrary tag
-
-distros=(fedora almalinux)
 
 typeset -A expdir
-expdir[fedora]=/scigroup/cvmfs/geant4/fedora36-gcc12/clas12Tags/dev/experiments
-expdir[almalinux]=/scigroup/cvmfs/geant4/almalinux9-gcc11/clas12Tags/dev/experiments
+expdir[almalinux-9.4]=/scigroup/cvmfs/geant4/g4install/almalinux9-gcc11-x86_64/clas12Tags/dev/experiments
+expdir[almalinux-10]=/scigroup/cvmfs/geant4/g4install/almalinux10-gcc14-x86_64/clas12Tags/dev/experiments
 
 # -----------------------------
 # Arg parsing
@@ -68,10 +64,6 @@ while (($#)); do
 			gt="${2:?missing value for $1}"
 			shift 2
 			;;
-		--mt)
-			mt="${2:?missing value for $1}"
-			shift 2
-			;;
 		-h | --help)
 			usage
 			exit 0
@@ -91,7 +83,7 @@ die() {
 	print -u2 -- "ERROR: $*"
 	exit 1
 }
-ensure_dir() { mkdir -p -- "${1:?missing dir}"; }
+ensure_dir() { run "mkdir -p -- ${(qq)1}"; }
 
 run() {
 	if ((dry_run)); then
@@ -125,14 +117,19 @@ ensure_bin_exec() {
 have rsync || die "rsync not found on this machine; install/load it."
 
 stage_base="${workdir}/stage"
-[[ -d "$stage_base" ]] || die "Stage base not found: $ noticed: ${stage_base}"
+[[ -d "$stage_base" ]] || die "Stage base not found: ${stage_base}"
 
 distros=("${(@s:,:)distros_csv}")
+[[ -n "$distros_csv" ]] || die "No distros selected."
+[[ -n "$gt" && "$gt" != */* && "$gt" != . && "$gt" != .. ]] || die "Invalid GEMC tag: $gt"
+for d in "${distros[@]}"; do
+	[[ -n "${expdir[$d]:-}" ]] || die "No expdir mapping for distro '$d'"
+done
 
 echo
 echo "Syncing distros: ${distros[*]}"
 echo "Stage base: $stage_base"
-echo "Tags: gt=${gt} mt=${mt}"
+echo "Tag: gt=${gt}"
 
 for d in "${distros[@]}"; do
 	[[ -n "${expdir[$d]:-}" ]] || die "No expdir mapping for distro '$d'"
@@ -140,7 +137,6 @@ for d in "${distros[@]}"; do
 	stage_root="${stage_base}/${d}/${repo_name}"
 	src_tag="${stage_root}/${gt}"
 	src_exp="${src_tag}/experiments"
-	src_mlib="${stage_base}/${d}/mlibrary/${mt}"
 
 	[[ -d "$src_exp" ]] || die "Staged experiments not found: $src_exp"
 
@@ -148,22 +144,15 @@ for d in "${distros[@]}"; do
 	tgt_exp="${expdir[$d]%/clas12Tags/dev/experiments}/clas12Tags/${gt}/experiments"
 	tgt_tag="${tgt_exp%/experiments}"   # .../clas12Tags/<gt>
 
-	# derive distro root and mlibrary target from tgt_tag
-	base="${tgt_tag%/clas12Tags/${gt}}" # .../<distro-root> (sibling of clas12Tags)
-	tgt_mlib="${base}/mlibrary/${mt}"   # .../<distro-root>/mlibrary/<mt>
-
 	echo
 	echo "---- Sync: $d ----"
 	echo "  src_tag : $src_tag"
 	echo "  tgt_tag : $tgt_tag"
 	echo "  src_exp : $src_exp"
 	echo "  tgt_exp : $tgt_exp"
-	echo "  src_mlib: $src_mlib"
-	echo "  tgt_mlib: $tgt_mlib"
 
 	ensure_dir "$tgt_tag"
 	ensure_dir "$tgt_exp"
-	ensure_dir "$tgt_mlib"
 
 	rsync_copy=(-a)                 # copy/update only (NO pruning)
 	rsync_mirror=(-a --delete)      # mirror with pruning
@@ -179,13 +168,6 @@ for d in "${distros[@]}"; do
 	# 2) Mirror <gt>/experiments WITH pruning
 	[[ -d "$src_exp" ]] || die "Staged experiments not found: $src_exp"
 	run "rsync ${(@q)rsync_mirror} ${(qq)src_exp}/ ${(qq)tgt_exp}/"
-
-	# 3) Copy/update mlibrary/<mt> WITHOUT pruning
-	if [[ -d "$src_mlib" ]]; then
-	  run "rsync ${(@q)rsync_copy} ${(qq)src_mlib}/ ${(qq)tgt_mlib}/"
-	else
-	  echo "NOTE: staged mlibrary/${mt} not found for $d (skipping mlibrary sync)"
-	fi
 
 done
 

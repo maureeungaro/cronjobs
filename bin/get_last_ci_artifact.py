@@ -3,11 +3,12 @@ import argparse
 import os
 import sys
 import zipfile
-import io
+import shutil
+import tarfile
+from pathlib import PurePosixPath
 import requests
 import subprocess
 import tempfile
-import time
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -27,15 +28,6 @@ def read_token():
 	return token
 
 
-def pick_workflow(os_type: str) -> str:
-	mapping = {
-		"almalinux": "build_gemc_almalinux.yml",
-		"fedora":    "build_gemc_fedora.yml",
-		"ubuntu":    "build_gemc_ubuntu.yml",
-	}
-	return mapping[os_type]
-
-
 def gh_get(url: str, token: str, params=None):
 	headers = {
 		"Authorization": f"Bearer {token}",
@@ -52,7 +44,7 @@ def gh_get(url: str, token: str, params=None):
 		status=5,
 		backoff_factor=1.5,
 		status_forcelist=[429, 500, 502, 503, 504],
-		method_whitelist=frozenset(["GET"]),
+		allowed_methods=frozenset(["GET"]),
 	)
 	adapter = HTTPAdapter(max_retries=retry)
 	session.mount("https://", adapter)
@@ -64,21 +56,13 @@ def gh_get(url: str, token: str, params=None):
 		die(f"GitHub request failed for {url}\nError: {e}")
 
 	if r.status_code == 401:
-		tok_len = len(token)
-		tok_prefix = token[:10] + "…" if tok_len >= 10 else token
-		die(
-			"Failed to authenticate with GitHub (401 Bad credentials).\n"
-			"- The token may be expired, revoked, or not the one you intended (\"not renewed\").\n"
-			"- Confirm the token file (~/.mauri) contains the correct current token.\n"
-			f"- Token fingerprint (safe): prefix={tok_prefix}  length={tok_len}\n"
-			f"Response: {r.text}"
-		)
+		die("Failed to authenticate with GitHub (401). Check the token in ~/.mauri.")
 
 	r.raise_for_status()
 	return r
 
 
-def download_artifact_zip(download_url: str, token: str, artifact_name: str):
+def download_artifact_zip(download_url: str, token: str, artifact_name: str, output_dir="."):
 	session = requests.Session()
 
 	api_headers = {
@@ -99,80 +83,86 @@ def download_artifact_zip(download_url: str, token: str, artifact_name: str):
 		die(f"Expected redirect for artifact download, got HTTP {r.status_code}.\nResponse: {r.text}")
 
 	direct_url = r.headers["Location"]
-	print(f"Redirected to: {direct_url}")
-	host = direct_url.split("/")[2]
-	print(f"NOTE: redirected host is {host}. If downloads fail with connection resets, "
-	      f"this host may be blocked from this network; try proxy or download elsewhere.")
 
-	# 2) Download via curl (works in your environment), then unzip
-	with tempfile.NamedTemporaryFile(prefix=f"{artifact_name}_", suffix=".zip", delete=False) as tf:
-		zip_path = tf.name
+	# GitHub wraps the install tarball in a ZIP. Unpack the tarball's single
+	# package directory directly into the selected installation prefix.
+	with tempfile.TemporaryDirectory(prefix="gemc-artifact-") as tmp:
+		zip_path = os.path.join(tmp, "artifact.zip")
+		subprocess.run([
+			"curl", "-L", "--fail", "--retry", "2", "--retry-delay", "1",
+			"--connect-timeout", "20", "--max-time", "600", "-o", zip_path, direct_url,
+		], check=True)
+		with zipfile.ZipFile(zip_path) as zf:
+			archives = [name for name in zf.namelist() if name.endswith(".tar.gz")]
+			if len(archives) != 1:
+				die(f"Expected one install tarball in {artifact_name}, found {len(archives)}.")
+			tar_path = os.path.join(tmp, "install.tar.gz")
+			with zf.open(archives[0]) as src, open(tar_path, "wb") as dst:
+				shutil.copyfileobj(src, dst)
 
-	cmd = [
-		"curl",
-		"-L", "--fail",
-		"--retry", "2",  "--retry-delay", "1",
-		"--connect-timeout", "20", "--max-time", "600",
-		"-o", zip_path,
-		direct_url,
-	]
+		with tarfile.open(tar_path, "r:gz") as tf:
+			members = tf.getmembers()
+			roots = set()
+			for member in members:
+				path = PurePosixPath(member.name)
+				if path.is_absolute() or ".." in path.parts or not path.parts:
+					die(f"Invalid tarball member: {member.name}")
+				roots.add(path.parts[0])
+			if len(roots) != 1:
+				die("Expected a single package directory in the install tarball.")
 
-	try:
-		subprocess.run(cmd, check=True)
-	except subprocess.CalledProcessError as e:
-		die(f"curl failed while downloading artifact zip.\nCommand: {' '.join(cmd)}\nError: {e}")
+		os.makedirs(output_dir, exist_ok=True)
+		subprocess.run([
+			"tar", "-xzf", tar_path, "--strip-components=1", "--no-same-owner", "-C", output_dir,
+		], check=True)
 
-	with zipfile.ZipFile(zip_path) as zf:
-		zf.extractall(".")
-	os.unlink(zip_path)
+	print(f"Artifact '{artifact_name}' installed in {output_dir}.")
 
-	print(f"Artifact '{artifact_name}' downloaded and extracted.")
+
+def select_artifact(artifacts, name):
+	matches = [a for a in artifacts if a.get("name") == name and not a.get("expired", False)]
+	if len(matches) != 1:
+		die(f"Expected one unexpired artifact named '{name}', found {len(matches)}.")
+	return matches[0]
 
 
 def main():
-	parser = argparse.ArgumentParser(
-		description="Fetch latest artifact from a workflow on main for a given OS."
-	)
-	parser.add_argument("os_type", choices=["almalinux", "fedora", "ubuntu"],
-	                    help="Which OS workflow to use.")
+	parser = argparse.ArgumentParser(description="Fetch a successful AlmaLinux GEMC deploy tarball from main.")
+	parser.add_argument("os_type", choices=["almalinux"])
+	parser.add_argument("--os-version", choices=["9.4", "10"], default="9.4")
+	parser.add_argument("--arch", choices=["amd64", "arm64"], default="amd64")
+	parser.add_argument("--tag", default="dev", help="GEMC image tag (default: dev).")
+	parser.add_argument("--output", default=".", help="Installation directory (default: current directory).")
 	args = parser.parse_args()
 
 	token = read_token()
 	repo = "gemc/clas12Tags"
-	workflow_id = pick_workflow(args.os_type)
-
-	# 1) List runs for that workflow
-	runs_url = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow_id}/runs"
-	runs = gh_get(runs_url, token, params={"per_page": 50}).json().get("workflow_runs", [])
-
-	# Filter to main branch and prefer the most recent successful run (if available)
-	main_runs = [run for run in runs if run.get("head_branch") == "main"]
-	if not main_runs:
-		die("No workflow runs found for 'main' branch.")
-
-	# Prefer completed+successful; otherwise fall back to the newest main run
-	successful = [r for r in main_runs if
-	              r.get("status") == "completed" and r.get("conclusion") == "success"]
-	chosen = successful[0] if successful else main_runs[0]
+	runs_url = f"https://api.github.com/repos/{repo}/actions/workflows/deploy.yml/runs"
+	runs = gh_get(runs_url, token, params={
+		"branch": "main", "status": "success", "per_page": 100,
+	}).json().get("workflow_runs", [])
+	successful = [r for r in runs if r.get("head_branch") == "main"
+	              and r.get("status") == "completed" and r.get("conclusion") == "success"]
+	if not successful:
+		die("No successful completed deploy runs found on main.")
+	chosen = successful[0]
 	run_id = chosen["id"]
-	run_html = chosen.get("html_url", "(no url)")
-	print(
-		f"Using run {run_id} {run_html} (status={chosen.get('status')}, conclusion={chosen.get('conclusion')})")
+	print(f"Using deploy run {run_id}: {chosen.get('html_url', '')}")
 
-	# 2) Get artifacts for that run
 	arts_url = f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/artifacts"
-	artifacts = gh_get(arts_url, token).json().get("artifacts", [])
+	artifacts = []
+	page = 1
+	while True:
+		batch = gh_get(arts_url, token, params={"per_page": 100, "page": page}).json().get("artifacts", [])
+		artifacts.extend(batch)
+		if len(batch) < 100:
+			break
+		page += 1
 
-	if not artifacts:
-		die(f"No artifacts found for run id {run_id} on 'main'.")
-
-	# Pick the newest artifact (GitHub returns newest first)
-	latest = artifacts[0]
-	name = latest["name"]
-	dl_url = latest["archive_download_url"]
-	print(f"Latest artifact: {name}\nDownload URL: {dl_url}")
-
-	download_artifact_zip(dl_url, token, name)
+	name = f"clas12tags-tarball-{args.tag}-almalinux-{args.os_version}-{args.arch}"
+	artifact = select_artifact(artifacts, name)
+	print(f"Downloading {name}")
+	download_artifact_zip(artifact["archive_download_url"], token, name, args.output)
 
 
 if __name__ == "__main__":
