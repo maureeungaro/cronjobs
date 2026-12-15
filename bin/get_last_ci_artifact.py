@@ -118,11 +118,30 @@ def download_artifact_zip(download_url: str, token: str, artifact_name: str, out
 	print(f"Artifact '{artifact_name}' installed in {output_dir}.")
 
 
-def select_artifact(artifacts, name):
-	matches = [a for a in artifacts if a.get("name") == name and not a.get("expired", False)]
-	if len(matches) != 1:
-		die(f"Expected one unexpired artifact named '{name}', found {len(matches)}.")
-	return matches[0]
+def select_artifact(repo, token, runs, name):
+	for run in runs:
+		run_id = run["id"]
+		url = f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/artifacts"
+		named = []
+		page = 1
+		while True:
+			params = {"per_page": 100, "page": page}
+			batch = gh_get(url, token, params=params).json().get("artifacts", [])
+			named.extend(a for a in batch if a.get("name") == name)
+			if len(batch) < 100:
+				break
+			page += 1
+
+		matches = [a for a in named if not a.get("expired", False)]
+		if not matches:
+			reason = "expired" if named else "missing"
+			print(f"Skipping deploy run {run_id}: '{name}' is {reason}.")
+			continue
+		if len(matches) > 1:
+			die(f"Deploy run {run_id} has {len(matches)} unexpired artifacts named '{name}'.")
+		print(f"Using deploy run {run_id}: {run.get('html_url', '')}")
+		return matches[0]
+	die(f"No unexpired '{name}' in the last {len(runs)} successful deploy runs on main.")
 
 
 def main():
@@ -144,22 +163,9 @@ def main():
 	              and r.get("status") == "completed" and r.get("conclusion") == "success"]
 	if not successful:
 		die("No successful completed deploy runs found on main.")
-	chosen = successful[0]
-	run_id = chosen["id"]
-	print(f"Using deploy run {run_id}: {chosen.get('html_url', '')}")
-
-	arts_url = f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/artifacts"
-	artifacts = []
-	page = 1
-	while True:
-		batch = gh_get(arts_url, token, params={"per_page": 100, "page": page}).json().get("artifacts", [])
-		artifacts.extend(batch)
-		if len(batch) < 100:
-			break
-		page += 1
 
 	name = f"clas12tags-tarball-{args.tag}-almalinux-{args.os_version}-{args.arch}"
-	artifact = select_artifact(artifacts, name)
+	artifact = select_artifact(repo, token, successful, name)
 	print(f"Downloading {name}")
 	download_artifact_zip(artifact["archive_download_url"], token, name, args.output)
 
