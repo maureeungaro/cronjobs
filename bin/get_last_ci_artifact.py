@@ -44,7 +44,6 @@ def gh_get(url: str, token: str, params=None):
 		status=5,
 		backoff_factor=1.5,
 		status_forcelist=[429, 500, 502, 503, 504],
-		allowed_methods=frozenset(["GET"]),
 	)
 	adapter = HTTPAdapter(max_retries=retry)
 	session.mount("https://", adapter)
