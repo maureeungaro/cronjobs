@@ -14,7 +14,7 @@ MAILTO=ungaro@jlab.org
 # sync artifacts to cvmfs from /work, can only be done in 240[12]
 cj=/home/ungaro/cronjobs
 rll=/home/ungaro/cronjobs/run_with_lock_and_log.zsh
-42       */2  *  *  *   $rll $cj/sync_gemc_work_to_cvmfs.zsh
+42  */10  *  *  *   $rll $cj/sync_gemc_work_to_cvmfs.zsh
 
 
 
