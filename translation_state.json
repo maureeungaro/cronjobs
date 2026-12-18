@@ -74,46 +74,46 @@
   "gemc/home": {
     "index.markdown": {
       "it": {
-        "src_sha256": "c2e49a382cc254dbee73ba4dcb718528bb8812e90c262b907b233e24e2598837",
-        "updated": "2026-12-16T15:50:29",
-        "tag": "683030c"
+        "src_sha256": "e3427c5d7a1a048ca90583ceb986c46cba03f1f56cd57daad41b7546ffca26b7",
+        "updated": "2026-12-17T15:50:38",
+        "tag": "ac6f2ad"
       },
       "ja": {
-        "src_sha256": "c2e49a382cc254dbee73ba4dcb718528bb8812e90c262b907b233e24e2598837",
-        "updated": "2026-12-16T15:52:43",
-        "tag": "683030c"
+        "src_sha256": "e3427c5d7a1a048ca90583ceb986c46cba03f1f56cd57daad41b7546ffca26b7",
+        "updated": "2026-12-17T15:53:04",
+        "tag": "ac6f2ad"
       },
       "fr": {
-        "src_sha256": "c2e49a382cc254dbee73ba4dcb718528bb8812e90c262b907b233e24e2598837",
-        "updated": "2026-12-16T15:54:39",
-        "tag": "683030c"
+        "src_sha256": "e3427c5d7a1a048ca90583ceb986c46cba03f1f56cd57daad41b7546ffca26b7",
+        "updated": "2026-12-17T15:55:20",
+        "tag": "ac6f2ad"
       },
       "zh": {
-        "src_sha256": "c2e49a382cc254dbee73ba4dcb718528bb8812e90c262b907b233e24e2598837",
-        "updated": "2026-12-16T15:56:36",
-        "tag": "683030c"
+        "src_sha256": "e3427c5d7a1a048ca90583ceb986c46cba03f1f56cd57daad41b7546ffca26b7",
+        "updated": "2026-12-17T15:57:27",
+        "tag": "ac6f2ad"
       }
     },
     "b_installation.markdown": {
       "it": {
-        "src_sha256": "c664f19c955b1330adfe8121dfcd9a3087f8d7163605836d2d5a80be7001694a",
-        "updated": "2026-12-16T16:01:59",
-        "tag": "683030c"
+        "src_sha256": "b89cfd06517db892a558e3d22deddb38ef0ccbc991a7c3ad0127bc2d0681f07d",
+        "updated": "2026-12-17T16:02:50",
+        "tag": "ac6f2ad"
       },
       "ja": {
-        "src_sha256": "c664f19c955b1330adfe8121dfcd9a3087f8d7163605836d2d5a80be7001694a",
-        "updated": "2026-12-16T16:07:48",
-        "tag": "683030c"
+        "src_sha256": "b89cfd06517db892a558e3d22deddb38ef0ccbc991a7c3ad0127bc2d0681f07d",
+        "updated": "2026-12-18T07:15:07",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "c664f19c955b1330adfe8121dfcd9a3087f8d7163605836d2d5a80be7001694a",
-        "updated": "2026-12-17T08:46:59",
-        "tag": "683030c"
+        "src_sha256": "b89cfd06517db892a558e3d22deddb38ef0ccbc991a7c3ad0127bc2d0681f07d",
+        "updated": "2026-12-18T07:20:24",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "c664f19c955b1330adfe8121dfcd9a3087f8d7163605836d2d5a80be7001694a",
-        "updated": "2026-12-17T08:52:11",
-        "tag": "683030c"
+        "src_sha256": "b89cfd06517db892a558e3d22deddb38ef0ccbc991a7c3ad0127bc2d0681f07d",
+        "updated": "2026-12-18T07:25:33",
+        "tag": "69e7674"
       }
     },
     "c_examples.markdown": {
@@ -894,134 +894,134 @@
     },
     "_examples/basic/materials.md": {
       "it": {
-        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
-        "updated": "2026-12-11T09:10:40",
-        "tag": "da7834d"
+        "src_sha256": "ebfef67e6840518ce404ee0fe1a92b3f1c81eec0e4f2ad71f3d26788f3db1c42",
+        "updated": "2026-12-18T07:26:54",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
-        "updated": "2026-12-11T09:12:08",
-        "tag": "da7834d"
+        "src_sha256": "ebfef67e6840518ce404ee0fe1a92b3f1c81eec0e4f2ad71f3d26788f3db1c42",
+        "updated": "2026-12-18T07:28:19",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
-        "updated": "2026-12-11T09:13:31",
-        "tag": "da7834d"
+        "src_sha256": "ebfef67e6840518ce404ee0fe1a92b3f1c81eec0e4f2ad71f3d26788f3db1c42",
+        "updated": "2026-12-18T07:29:36",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "9384943b5f1cc4f28c6d5c4560efa4622465e80bf483ede2d5823f821cf221c6",
-        "updated": "2026-12-11T09:14:49",
-        "tag": "da7834d"
+        "src_sha256": "ebfef67e6840518ce404ee0fe1a92b3f1c81eec0e4f2ad71f3d26788f3db1c42",
+        "updated": "2026-12-18T07:30:51",
+        "tag": "69e7674"
       }
     },
     "_examples/basic/pyvista.md": {
       "it": {
-        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
-        "updated": "2026-12-11T09:15:18",
-        "tag": "da7834d"
+        "src_sha256": "f21bce56ffe1e9320f606543a5a8e708d318b478a5ea8b146e589054ad74552c",
+        "updated": "2026-12-18T07:31:15",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
-        "updated": "2026-12-11T09:15:46",
-        "tag": "da7834d"
+        "src_sha256": "f21bce56ffe1e9320f606543a5a8e708d318b478a5ea8b146e589054ad74552c",
+        "updated": "2026-12-18T07:31:43",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
-        "updated": "2026-12-11T09:16:13",
-        "tag": "da7834d"
+        "src_sha256": "f21bce56ffe1e9320f606543a5a8e708d318b478a5ea8b146e589054ad74552c",
+        "updated": "2026-12-18T07:32:07",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "fe888482d090ca188bdd763277567f5e31e96b3f516efc759ea8eb6e1127d2eb",
-        "updated": "2026-12-11T09:16:37",
-        "tag": "da7834d"
+        "src_sha256": "f21bce56ffe1e9320f606543a5a8e708d318b478a5ea8b146e589054ad74552c",
+        "updated": "2026-12-18T07:32:30",
+        "tag": "69e7674"
       }
     },
     "_examples/basic/scintillator_barrel.md": {
       "it": {
-        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
-        "updated": "2026-12-11T09:17:57",
-        "tag": "da7834d"
+        "src_sha256": "927defa83530afd404169be26db2f353e11854a378955da689e158efa0eed46b",
+        "updated": "2026-12-18T07:33:41",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
-        "updated": "2026-12-11T09:19:22",
-        "tag": "da7834d"
+        "src_sha256": "927defa83530afd404169be26db2f353e11854a378955da689e158efa0eed46b",
+        "updated": "2026-12-18T07:35:03",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
-        "updated": "2026-12-11T09:20:38",
-        "tag": "da7834d"
+        "src_sha256": "927defa83530afd404169be26db2f353e11854a378955da689e158efa0eed46b",
+        "updated": "2026-12-18T07:36:12",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "cad2525f8f1b9c74afc5f412283118eb84796b87ebd92b33a62898c315f253d5",
-        "updated": "2026-12-11T09:21:54",
-        "tag": "da7834d"
+        "src_sha256": "927defa83530afd404169be26db2f353e11854a378955da689e158efa0eed46b",
+        "updated": "2026-12-18T07:37:21",
+        "tag": "69e7674"
       }
     },
     "_examples/basic/simple_flux.md": {
       "it": {
-        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
-        "updated": "2026-12-11T09:22:54",
-        "tag": "da7834d"
+        "src_sha256": "2bfe8ed4f3735ab091f7850b0d7c5a86ad9b8319b0c51098898a59b38d2f3ce6",
+        "updated": "2026-12-18T07:38:16",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
-        "updated": "2026-12-11T09:24:00",
-        "tag": "da7834d"
+        "src_sha256": "2bfe8ed4f3735ab091f7850b0d7c5a86ad9b8319b0c51098898a59b38d2f3ce6",
+        "updated": "2026-12-18T07:39:19",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
-        "updated": "2026-12-11T09:25:01",
-        "tag": "da7834d"
+        "src_sha256": "2bfe8ed4f3735ab091f7850b0d7c5a86ad9b8319b0c51098898a59b38d2f3ce6",
+        "updated": "2026-12-18T07:40:12",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "f5e2a691a51956327aba513ac52a330456a25a10ee7451569ebf7d44b53b5216",
-        "updated": "2026-12-11T09:25:59",
-        "tag": "da7834d"
+        "src_sha256": "2bfe8ed4f3735ab091f7850b0d7c5a86ad9b8319b0c51098898a59b38d2f3ce6",
+        "updated": "2026-12-18T07:41:06",
+        "tag": "69e7674"
       }
     },
     "_examples/clas12/dc.md": {
       "it": {
-        "src_sha256": "ceaa1f559820b968402653c664a4f7bc7fcec80a29061fd23979cb18b42da8b5",
-        "updated": "2026-10-13T07:04:03",
-        "tag": "8dbca9c"
+        "src_sha256": "c8b3805e21302e20f82be2138c633a954b9c67143762a40fef4bb45ec847ec0a",
+        "updated": "2026-12-18T07:42:04",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "ceaa1f559820b968402653c664a4f7bc7fcec80a29061fd23979cb18b42da8b5",
-        "updated": "2026-10-13T07:05:13",
-        "tag": "8dbca9c"
+        "src_sha256": "c8b3805e21302e20f82be2138c633a954b9c67143762a40fef4bb45ec847ec0a",
+        "updated": "2026-12-18T07:43:07",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "ceaa1f559820b968402653c664a4f7bc7fcec80a29061fd23979cb18b42da8b5",
-        "updated": "2026-10-13T08:27:10",
-        "tag": "8dbca9c"
+        "src_sha256": "c8b3805e21302e20f82be2138c633a954b9c67143762a40fef4bb45ec847ec0a",
+        "updated": "2026-12-18T07:44:02",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "ceaa1f559820b968402653c664a4f7bc7fcec80a29061fd23979cb18b42da8b5",
-        "updated": "2026-10-13T08:28:30",
-        "tag": "8dbca9c"
+        "src_sha256": "c8b3805e21302e20f82be2138c633a954b9c67143762a40fef4bb45ec847ec0a",
+        "updated": "2026-12-18T07:44:57",
+        "tag": "69e7674"
       }
     },
     "_examples/clas12/ec.md": {
       "it": {
-        "src_sha256": "8d45b08324714e50b183343c65c88e363522ce939d2277cc64078f7ffe5fed09",
-        "updated": "2026-10-13T10:16:44",
-        "tag": "8dbca9c"
+        "src_sha256": "7be70da665584e99d49a08315fe65b1cd4570065c0b4a490ba542f52e9c71bf3",
+        "updated": "2026-12-18T07:45:57",
+        "tag": "69e7674"
       },
       "ja": {
-        "src_sha256": "8d45b08324714e50b183343c65c88e363522ce939d2277cc64078f7ffe5fed09",
-        "updated": "2026-10-13T10:18:24",
-        "tag": "8dbca9c"
+        "src_sha256": "7be70da665584e99d49a08315fe65b1cd4570065c0b4a490ba542f52e9c71bf3",
+        "updated": "2026-12-18T07:47:04",
+        "tag": "69e7674"
       },
       "fr": {
-        "src_sha256": "8d45b08324714e50b183343c65c88e363522ce939d2277cc64078f7ffe5fed09",
-        "updated": "2026-10-13T10:19:32",
-        "tag": "8dbca9c"
+        "src_sha256": "7be70da665584e99d49a08315fe65b1cd4570065c0b4a490ba542f52e9c71bf3",
+        "updated": "2026-12-18T07:48:02",
+        "tag": "69e7674"
       },
       "zh": {
-        "src_sha256": "8d45b08324714e50b183343c65c88e363522ce939d2277cc64078f7ffe5fed09",
-        "updated": "2026-10-13T10:20:38",
-        "tag": "8dbca9c"
+        "src_sha256": "7be70da665584e99d49a08315fe65b1cd4570065c0b4a490ba542f52e9c71bf3",
+        "updated": "2026-12-18T07:48:59",
+        "tag": "69e7674"
       }
     },
     "_examples/clas12/ft.md": {
@@ -1291,20 +1291,20 @@
   },
   "gemc/home-examples-data": {
     "it": {
-      "src_sha256": "e44bc605f00d3890661d97c8ce3885b6a97b99213e13910b094997e5b48fabb7",
-      "updated": "2026-10-13T10:56:37"
+      "src_sha256": "6d403e7c97de6f2a5e8286fc85f68c074d83ba0ecaf69b2a69173773390cbd3b",
+      "updated": "2026-12-17T17:57:44"
     },
     "ja": {
-      "src_sha256": "e44bc605f00d3890661d97c8ce3885b6a97b99213e13910b094997e5b48fabb7",
-      "updated": "2026-10-13T10:56:59"
+      "src_sha256": "6d403e7c97de6f2a5e8286fc85f68c074d83ba0ecaf69b2a69173773390cbd3b",
+      "updated": "2026-12-18T08:40:38"
     },
     "zh": {
-      "src_sha256": "e44bc605f00d3890661d97c8ce3885b6a97b99213e13910b094997e5b48fabb7",
-      "updated": "2026-10-13T10:57:55"
+      "src_sha256": "6d403e7c97de6f2a5e8286fc85f68c074d83ba0ecaf69b2a69173773390cbd3b",
+      "updated": "2026-12-18T08:42:03"
     },
     "fr": {
-      "src_sha256": "e44bc605f00d3890661d97c8ce3885b6a97b99213e13910b094997e5b48fabb7",
-      "updated": "2026-10-14T07:28:39"
+      "src_sha256": "6d403e7c97de6f2a5e8286fc85f68c074d83ba0ecaf69b2a69173773390cbd3b",
+      "updated": "2026-12-18T08:41:09"
     }
   },
   "gemc/home-ui-strings": {

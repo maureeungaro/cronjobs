@@ -15,6 +15,8 @@ MAILTO=ungaro@jlab.org
 cj=/home/ungaro/cronjobs
 rll=/home/ungaro/cronjobs/run_with_lock_and_log.zsh
 42  */10  *  *  *   $rll $cj/sync_gemc_work_to_cvmfs.zsh
+2-59/10 *  *  *  *  cd /scigroup/cvmfs/geant4/           && git pull >/dev/null
+3-59/10 *  *  *  *  cd /scigroup/cvmfs/geant4/g4install  && git pull >/dev/null
 
 
 

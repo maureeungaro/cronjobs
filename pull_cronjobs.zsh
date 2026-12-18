@@ -58,6 +58,6 @@ if [[ $myemv_location != "na" ]]; then
 	safe_pull "$myemv_location"
 fi
 
-
-echo Crontabbing: "$cron_location/$cronfile"
-/usr/bin/crontab "$cron_location/$cronfile"
+cron_path="$cron_location/crontabs/$cronfile"
+echo Crontabbing: "$cron_path"
+/usr/bin/crontab "$cron_path"

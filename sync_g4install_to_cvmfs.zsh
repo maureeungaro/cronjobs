@@ -8,7 +8,7 @@ umask 077
 outdir=/scigroup/cvmfs/geant4/g4install
 container_dir=/cvmfs/oasis.opensciencegrid.org/geant4/g4install
 
-g4version="11.4.1"
+g4version="11.5.0"
 registry_base_address="ghcr.io/gemc/g4install"
 
 usage() {
